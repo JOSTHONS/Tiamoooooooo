@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>San Valentín Legendario 💖</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- THREE JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128/examples/js/loaders/GLTFLoader.js"></script>
+</head>
+
+<body>
+
+<div id="intro">
+    <h1>✨   Desde que llegaste a mi vida todo cambió.
+              Iluminas mis días, calmas mis miedos
+              y haces que cada momento sea especial
+              Eres la mejor y creo que te mereces
+              el mundo entero amorcito. <br>
+              Quisiera hacer una pregunta Muy Importante ✨</h1>
+    <button onclick="iniciar()">Entrar 💖</button>
+</div>
+
+<div id="ui" class="hidden">
+    <h1 id="pregunta">¿Quieres ser mi San Valentín amorcito? 💘</h1>
+    <div class="botones">
+        <button id="si">💖 Sí 💖</button>
+        <button id="no">💔 No 💔</button>
+    </div>
+    <div id="mensaje"></div>
+</div>
+
+<audio id="musica" src="musica.mp3" loop></audio>
+
+<script src="app.js"></script>
+</body>
+</html>
